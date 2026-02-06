@@ -1,0 +1,14 @@
+C:\progra git\examen\examen\bin\Debug\net10.0\examen.exe
+C:\progra git\examen\examen\bin\Debug\net10.0\examen.deps.json
+C:\progra git\examen\examen\bin\Debug\net10.0\examen.runtimeconfig.json
+C:\progra git\examen\examen\bin\Debug\net10.0\examen.dll
+C:\progra git\examen\examen\bin\Debug\net10.0\examen.pdb
+C:\progra git\examen\examen\obj\Debug\net10.0\examen.GeneratedMSBuildEditorConfig.editorconfig
+C:\progra git\examen\examen\obj\Debug\net10.0\examen.AssemblyInfoInputs.cache
+C:\progra git\examen\examen\obj\Debug\net10.0\examen.AssemblyInfo.cs
+C:\progra git\examen\examen\obj\Debug\net10.0\examen.csproj.CoreCompileInputs.cache
+C:\progra git\examen\examen\obj\Debug\net10.0\examen.dll
+C:\progra git\examen\examen\obj\Debug\net10.0\refint\examen.dll
+C:\progra git\examen\examen\obj\Debug\net10.0\examen.pdb
+C:\progra git\examen\examen\obj\Debug\net10.0\examen.genruntimeconfig.cache
+C:\progra git\examen\examen\obj\Debug\net10.0\ref\examen.dll
